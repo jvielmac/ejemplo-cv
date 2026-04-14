@@ -1,0 +1,32 @@
+body {
+    background-color: #384959;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.seccion {
+    border: 4px ridge #88bdf2;
+    height: 100%;
+    margin: 10px 0px;
+    padding: 6px;
+}
+
+.destacar, .periodo {
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+}
+
+.titulo p {
+    font-size: 16pt;
+}
+
+.desc {
+    padding-left: 10px;
+}
+
+.contacto {
+    margin: 25px 0px;
+}
